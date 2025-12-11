@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Vicken - Fresh, Juicy, Finger-Lickin’ Good Chicken in Pune</title>
+    <meta name="description" content="Discover Chicken Vicken in Pune for fresh, juicy, flavor-packed chicken dishes. Perfect for family meals, hangouts, and cravings. Order now!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Chicken Vicken</h1>
+            <p class="tagline">Fresh. Juicy. Finger-Lickin’ Good.</p>
+            <p class="city">Pune</p>
+            <div class="hero-image-placeholder">
+                <p>Hero Image Placeholder</p>
+            </div>
+            <div class="buttons">
+                <a href="tel:+91XXXXXXXXXX" class="btn primary">Call To Order</a>
+                <a href="https://maps.google.com/?q=Your+Shop+Address+Here,+Pune" class="btn secondary" target="_blank">View Location</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Chicken Vicken is a local favourite known for fresh, juicy, flavour-packed chicken dishes. We focus on quality ingredients, fast service, and great taste — perfect for family meals, friends' hangouts, and late-night cravings.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2>Menu</h2>
+            <p class="coming-soon">Menu coming soon!</p>
+            <div class="menu-items">
+                <div class="menu-item">
+                    <h3>Item 1</h3>
+                    <p class="price">₹XXX</p>
+                    <p class="description">Short description for Item 1.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Item 2</h3>
+                    <p class="price">₹XXX</p>
+                    <p class="description">Short description for Item 2.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Item 3</h3>
+                    <p class="price">₹XXX</p>
+                    <p class="description">Short description for Item 3.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> +91XXXXXXXXXX</p>
+                <p><strong>Address:</strong> Your Shop Address Here, Pune</p>
+                <p><strong>Hours:</strong> Mon–Sun: 12 PM – 11 PM</p>
+                <a href="https://wa.me/91XXXXXXXXXX" class="btn whatsapp" target="_blank">Order via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Chicken Vicken. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple fade-in animation on scroll
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
